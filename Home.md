@@ -8,7 +8,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 - Servais Léon
 - Quentin Laruelle
 - Louis Guiot
-* Lien vers le Docker Hub
+
 
 ## Répartition des tâches
 
