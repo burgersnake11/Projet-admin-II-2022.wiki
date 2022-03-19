@@ -2,28 +2,25 @@
 
 Traduction du CdC en besoins techniques.  
 
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+-Il faut une solution de connexion à Internet.  
+-Il faut un accès aux services externes et internes de l'entreprise.  
+-Il faut utiliser un système d'adressage IP correspondant au nombre d'appareils présents dans l'entreprise.  
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
-
 ## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+A. Configuration créée par nos soins  
+B. LWS, hébergeur tiers
+ 
 
 
-## Comparatif (non finalisé)
+## Comparatif
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+| Solution |Prix par an  	|Traffic	|
+|---   |---	|---	|
+| A     | 0  	|   illimité	|
+| B  	|   14.28-136.68eur	| illimité 	|
+
 
 
 ## Choix, descriptif précis et justification de la solution
