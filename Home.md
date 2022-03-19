@@ -27,11 +27,11 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 | Semaine  | A terminer  |
 |---|---|
 | S4  | Mise en place des outils  |
-| S5  | Configuration DNS   |
-| S6  |  |
-| S7  |   |
-| S8  |   |
-| S9  |   |
+| S5  | Configuration et analyse DNS   |
+| S6  | Analyse et configuration Intranet  |
+| S7  |  Analyse et configuration Mail |
+| S8  | Analyse et configuration VOIP  |
+| S9  |  Analyse et configuration Proto |
 | S10  |   |
 | S11  |   |
 | S12  |   |
