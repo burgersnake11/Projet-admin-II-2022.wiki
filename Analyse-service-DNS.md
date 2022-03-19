@@ -16,25 +16,22 @@ B. LWS, hébergeur tiers
 
 ## Comparatif
 
-| Solution |Prix par an  	|Traffic	|Nombres de boîtes mails |
-|---   |---	|---	|---  |
-| A     | 0  	|   illimité	| |
-| B  	|   14.28-136.68eur	| illimité 	| |
+| Solution |Prix par an  	|Traffic	|
+|---   |---	|---	|
+| A     | 0  	|   illimité	|
+| B  	|   14.28-136.68eur	| illimité 	|
 
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous recommandons l'utilisation 
+Suite à l'analyse, nous recommandons l'utilisation de notre configuration personnelle parce qu'elle permet une plus grande adaptabilité aux besoins précis de WoodyToys et elle est exclusivement développée pour notre client. En faisant ce choix là, nous respectons aussi la volonté de notre client à ne pas dépendre de fournisseurs ou hébergeurs externes pour leur solution de services internes.   
 
 
 ## Eléments de configuration
 
-Pour installer la solution, voici les étapes qu'il faudra suivre : 
+Pour configurer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
-
+-[X]installer docker
+-[]copier les fichiers du dossier DNS
+-[]Exécuter le dockerfile 
