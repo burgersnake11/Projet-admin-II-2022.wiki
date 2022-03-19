@@ -4,7 +4,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 ## Informations sur le groupe
 
-* Membres du groupe
+* Membres du groupe : 
 - Servais Léon
 - Quentin Laruelle
 - Louis Guiot
