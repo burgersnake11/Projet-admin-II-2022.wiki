@@ -2,8 +2,7 @@
 
 Traduction du CdC en besoins techniques.  
 
--Il faut une solution de connexion à Internet.  
--Il faut un accès aux services externes et internes de l'entreprise.  
+-Il faut une solution de connexion à Internet.    
 -Il faut utiliser un système d'adressage IP correspondant au nombre d'appareils présents dans l'entreprise.  
 
 # Identification et comparaison des solutions possibles
@@ -21,7 +20,7 @@ Les solutions proposées sur le marché présente toutes un défaut majeur assez
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous recommandons l'utilisation de notre configuration personnelle parce qu'elle permet une plus grande adaptabilité aux besoins précis de WoodyToys et elle est exclusivement développée pour notre client. En faisant ce choix là, nous respectons aussi la volonté de notre client de ne pas dépendre de fournisseurs ou hébergeurs externes pour leur solution de services internes.   
+Suite à l'analyse, nous recommandons l'utilisation de notre configuration personnelle parce qu'elle permet une plus grande adaptabilité aux besoins précis de WoodyToys. En faisant ce choix là, nous respectons aussi la volonté de notre client de ne pas dépendre de fournisseurs ou hébergeurs externes pour leur solution de services internes.   
 
 
 ## Eléments de configuration
