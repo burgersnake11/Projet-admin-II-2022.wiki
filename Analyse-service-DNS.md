@@ -16,16 +16,16 @@ B. LWS, hébergeur tiers
 
 ## Comparatif
 
-| Solution |Prix par an  	|Traffic	|
-|---   |---	|---	|
-| A     | 0  	|   illimité	|
-| B  	|   14.28-136.68eur	| illimité 	|
+| Solution |Prix par an  	|Traffic	|Nombres de boîtes mails |
+|---   |---	|---	|---  |
+| A     | 0  	|   illimité	| |
+| B  	|   14.28-136.68eur	| illimité 	| |
 
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Suite à l'analyse, nous recommandons l'utilisation 
 
 
 ## Eléments de configuration
