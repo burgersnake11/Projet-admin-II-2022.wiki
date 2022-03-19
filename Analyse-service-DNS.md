@@ -15,11 +15,7 @@ B. LWS, hébergeur tiers
 
 
 ## Comparatif
-
-| Solution |Prix par an  	|Traffic	|
-|---   |---	|---	|
-| A     | 0  	|   illimité	|
-| B  	|   14.28-136.68eur	| illimité 	|
+Les solutions proposées sur le marché présente toutes un défaut majeur assez évident par rapport à notre système: elles ne permettent pas à notre client d'être indépendant au niveau de ses services.
 
 
 
