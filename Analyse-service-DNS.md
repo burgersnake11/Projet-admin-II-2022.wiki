@@ -9,7 +9,7 @@ Traduction du CdC en besoins techniques.
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-A. Configuration créée par nos soins  
+A. Configuration créée et mise en place par nos soins  
 B. LWS, hébergeur tiers
  
 
