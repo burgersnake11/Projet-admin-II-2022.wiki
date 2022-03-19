@@ -27,6 +27,6 @@ Suite à l'analyse, nous recommandons l'utilisation de notre configuration perso
 
 Pour configurer la solution, voici les étapes qu'il faudra suivre : 
 
--[X]installer docker
--[]copier les fichiers du dossier DNS
--[]Exécuter le dockerfile 
+-[X]installer docker  
+-[]copier les fichiers du dossier DNS  
+-[]Exécuter le dockerfile   
