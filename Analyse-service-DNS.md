@@ -21,7 +21,7 @@ Les solutions proposées sur le marché présente toutes un défaut majeur assez
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous recommandons l'utilisation de notre configuration personnelle parce qu'elle permet une plus grande adaptabilité aux besoins précis de WoodyToys et elle est exclusivement développée pour notre client. En faisant ce choix là, nous respectons aussi la volonté de notre client à ne pas dépendre de fournisseurs ou hébergeurs externes pour leur solution de services internes.   
+Suite à l'analyse, nous recommandons l'utilisation de notre configuration personnelle parce qu'elle permet une plus grande adaptabilité aux besoins précis de WoodyToys et elle est exclusivement développée pour notre client. En faisant ce choix là, nous respectons aussi la volonté de notre client de ne pas dépendre de fournisseurs ou hébergeurs externes pour leur solution de services internes.   
 
 
 ## Eléments de configuration
