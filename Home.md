@@ -16,8 +16,8 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Toto (2*)  | Tutu (3*)  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  |
-| **Configuration**  |   |   |   |   |   |   |
+| **Analyse**  | Quentin (2*)  |  | |  |  |  |
+| **Configuration**  | Léon (2*)  |   |   |   |   |   |
 | **Documentation**  |   |   |   |   |   |   |
 | **Sécurisation**  |   |   |   |   |   |   |
 
