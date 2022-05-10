@@ -7,7 +7,7 @@
 * [[Sécurisation du service DNS]]
 
 # Service Web 
-* [[Analyse service Web]]
+* [Analyse service Web](https://github.com/burgersnake11/Projet-admin-II-2022/wiki/Analyse-Web)
 * Etat des configurations du service B
 * Documentation du service B
 * Sécurisation du service B
