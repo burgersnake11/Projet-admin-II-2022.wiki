@@ -7,7 +7,7 @@
 * [[Sécurisation du service DNS]]
 
 # Service Web 
-* [[Analyse service web]]
+* [[Analyse service Web]]
 * Etat des configurations du service B
 * Documentation du service B
 * Sécurisation du service B
