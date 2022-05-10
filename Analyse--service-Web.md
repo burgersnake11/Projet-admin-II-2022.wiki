@@ -1,3 +1,6 @@
+Analyse faite par Louis
+
+
 # Besoins techniques
 
 Dans le cahier des charges il est indiqué qu'il y a deux sites à héberger sur serveur : un site statiques en html/CSS et d'un site de vente en ligne codé en PHP/MySQL. Il faut donc un serveur capable de comprendre le protocole HTTP. Les deux sites doivent être accessible publiquement. La base de donnée sera quant à elle accessible seulement en interne pour rendre l'accessibilité plus sécurisée.
